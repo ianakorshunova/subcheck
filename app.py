@@ -405,6 +405,12 @@ st.set_page_config(
 st.title("SubCheck 🎬")
 st.write("A lightweight QA checker for SRT subtitle files.")
 
+st.info(
+    "Portfolio demo. "
+    "Please do not upload files containing "
+    "personal or confidential information."
+)
+
 with st.sidebar:
     st.header("QA Settings")
 
